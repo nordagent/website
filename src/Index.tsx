@@ -15,7 +15,8 @@ import {
 } from '@heroicons/react/20/solid';
 
 import {Background} from "./LandingPage.tsx";
-
+import logo from "@/resources/images/Logo.jpg";
+import ruben from "@/resources/images/Ruben.jpg";
 export default function TreKortHorisontalt() {
   return (
     <div className="flex gap-4 overflow-x-auto">
@@ -176,12 +177,12 @@ export const Index = () => {
               <span className="sr-only">Your Company</span>
               <img
                 alt=""
-                src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
+                src={logo}
                 className="h-8 w-auto dark:hidden"
               />
               <img
                 alt=""
-                src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+                src={logo}
                 className="h-8 w-auto not-dark:hidden"
               />
             </a>
@@ -215,12 +216,12 @@ export const Index = () => {
                 <span className="sr-only">Your Company</span>
                 <img
                   alt=""
-                  src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
+                  src={logo}
                   className="h-8 w-auto dark:hidden"
                 />
                 <img
                   alt=""
-                  src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+               src={logo}
                   className="h-8 w-auto not-dark:hidden"
                 />
               </a>
@@ -313,13 +314,12 @@ export const Index = () => {
         <div className="mt-32 sm:mt-56">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl sm:text-center">
-              <h2 className="text-base/7 font-semibold text-indigo-600 dark:text-indigo-400">Everything you need</h2>
+              <h2 className="text-base/7 font-semibold text-indigo-600 dark:text-indigo-400">Hva vi gjør</h2>
               <p className="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl sm:text-balance dark:text-white">
-                No server? No problem.
+                Tjenester/Fordeler
               </p>
               <p className="mt-6 text-lg/8 text-gray-600 dark:text-gray-300">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque,
-                iste dolor cupiditate blanditiis.
+                Automatiserte agenter. integrasjon med e-post, 24/7 tilgjengelighet og bookinger
               </p>
             </div>
           </div>
@@ -334,7 +334,7 @@ export const Index = () => {
               />
               <img
                 alt="App screenshot"
-                src="https://tailwindcss.com/plus-assets/img/component-images/dark-project-app-screenshot.png"
+                src={ruben}
                 width={2432}
                 height={1442}
                 className="mb-[-12%] rounded-xl shadow-2xl ring-1 ring-gray-900/10 not-dark:hidden dark:ring-white/10"
